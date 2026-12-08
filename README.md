@@ -5,9 +5,9 @@
 
 [中文说明](README_CN.md) · [English](README_EN.md)
 
-DynaFlux is a PyTorch traffic-flow forecasting framework that jointly models multi-period temporal patterns, global flow similarity, local road topology, and gated dilated temporal dynamics. The default task uses 12 historical 5-minute frames to forecast the next 12 frames, with aligned one-hour, one-day, and one-week context.
+DynaFlux forecasts traffic flow in PyTorch using temporal encoders, a global similarity graph, local road topology and gated dilated temporal layers. The default task uses 12 historical 5-minute frames to forecast the next 12 frames, with aligned one-hour, one-day, and one-week context.
 
-DynaFlux 是一个基于 PyTorch 的交通流量预测框架，联合建模多周期时间模式、全局流量相似关系、局部道路拓扑关系以及门控扩张时序动态。默认任务使用 12 个历史 5 分钟时间帧预测未来 12 帧，并同时引入前一小时、前一日与前一周的对齐信息。
+DynaFlux 使用时间编码器、全局流量相似图、局部路网拓扑和门控扩张时序层预测交通流量。默认任务使用 12 个历史 5 分钟时间帧预测未来 12 帧，并同时引入前一小时、前一日与前一周的对齐信息。
 
 ![DynaFlux Architecture](assets/architecture.svg)
 
