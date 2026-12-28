@@ -1,7 +1,6 @@
 # DynaFlux
 
-**Multi-Scale Dynamic Graph Learning for Traffic Flow Forecasting**  
-**面向交通流量预测的多尺度动态图学习框架**
+Multi-scale dynamic graph learning for traffic flow forecasting.
 
 [中文说明](README_CN.md) · [English](README_EN.md)
 
