@@ -1,6 +1,6 @@
 # DynaFlux — English Guide
 
-DynaFlux is a multi-scale dynamic graph framework for multi-step traffic-flow forecasting. It is designed to jointly represent short-term dynamics, daily periodicity and weekly periodicity while combining long-range flow similarity with local road topology.
+DynaFlux forecasts traffic flow from aligned hourly, daily and weekly input windows. It combines a graph of flow similarity with the local road network to predict the next 12 time steps.
 
 ## Architecture
 
